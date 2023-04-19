@@ -1,6 +1,13 @@
-# Pinterest
-## Mobiel
+# Mobiel
+## Algemene bevindingen
 <img width="1036" alt="Scherm­afbeelding 2023-04-19 om 13 27 39" src="https://user-images.githubusercontent.com/112861144/233061496-fe585393-9554-40c0-87fd-b3b49bf1edba.png">
 <img width="950" alt="Scherm­afbeelding 2023-04-19 om 13 28 04" src="https://user-images.githubusercontent.com/112861144/233061515-18814794-14ef-4b55-bd9a-aac9073c2abb.png">
 
+## Statistieken
+<img width="954" alt="Scherm­afbeelding 2023-04-19 om 13 40 35" src="https://user-images.githubusercontent.com/112861144/233064138-12850227-3ffd-4379-8547-90301b340e61.png">
 
+## Aanbevelingen
+<img width="955" alt="Scherm­afbeelding 2023-04-19 om 13 40 46" src="https://user-images.githubusercontent.com/112861144/233064144-28e6c19d-d190-4118-849c-4eeb9473c4a9.png">
+
+## Diagnostische gegevens
+<img width="956" alt="Scherm­afbeelding 2023-04-19 om 13 41 00" src="https://user-images.githubusercontent.com/112861144/233064147-c36df9f7-6794-4f6d-b314-8cd6984841db.png">
