@@ -1,5 +1,3 @@
-
-***
 ## Doel van de opdracht
 In deze opdracht ga je leren een Performance Audit te doen met PageSpeed Insights, een open-source tool om de performance van websites te testen en te verbeteren.
 
