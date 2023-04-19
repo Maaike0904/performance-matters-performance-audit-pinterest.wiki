@@ -6,5 +6,5 @@ In deze opdracht ga je leren een Performance Audit te doen met PageSpeed Insight
 - [ ] Het onderzoek is gedocumenteerd in de Wiki van de leertaak
 
 ## Pinterest
-Ik heb de website van [Pinterest](https://www.pinterest.ca/) getest
+Ik heb de website van _[Pinterest](https://www.pinterest.ca/)_ getest
 
