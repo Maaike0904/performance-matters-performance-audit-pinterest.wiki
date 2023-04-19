@@ -1,5 +1,6 @@
 # Desktop
 ## Algemene bevindingen
+Bekijk _[hier](https://pagespeed.web.dev/analysis/https-www-pinterest-ca/hhy52z1s0v?form_factor=desktop)_ zelf alle testresultaten van PageSpeed Insights van de desktop.
 <img width="1025" alt="Scherm­afbeelding 2023-04-19 om 13 35 42" src="https://user-images.githubusercontent.com/112861144/233063285-6418ac80-572f-4d28-990e-db6fa0c2a0a1.png">
 <img width="953" alt="Scherm­afbeelding 2023-04-19 om 13 35 51" src="https://user-images.githubusercontent.com/112861144/233063293-95f2104f-c4b1-45fc-8dbd-cbdc9d946c32.png">
 
