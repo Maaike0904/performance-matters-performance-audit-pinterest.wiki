@@ -4,3 +4,6 @@ In deze opdracht ga je leren een Performance Audit te doen met PageSpeed Insight
 ## Defenitions of done
 - [ ] Er is met PageSpeed Insights een Performance Audit van een bestaande website gedaan
 - [ ] Het onderzoek is gedocumenteerd in de Wiki van de leertaak
+
+## PageSpeed Insights
+
