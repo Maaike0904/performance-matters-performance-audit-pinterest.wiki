@@ -1,4 +1,3 @@
-# Mobiel
 ## Algemene bevindingen
 Bekijk _[hier](https://pagespeed.web.dev/analysis/https-www-pinterest-ca/hhy52z1s0v?form_factor=mobile)_ zelf alle testresultaten van PageSpeed Insights van de mobiele website.
 
