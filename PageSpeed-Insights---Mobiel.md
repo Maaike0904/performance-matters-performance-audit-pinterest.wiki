@@ -18,3 +18,13 @@ Bekijk _[hier](https://pagespeed.web.dev/analysis/https-www-pinterest-ca/hhy52z1
 Largest Contentful Paint (LCP) meet de laadsnelheid. Het markeert het punt in de tijdlijn van het laden van de pagina wanneer de hoofdinhoud van de pagina waarschijnlijk is geladen. Een snel LCP helpt de gebruiker gerust te stellen dat de pagina nuttig is.
 
 De statistiek Largest Contentful Paint (LCP) rapporteert de weergavetijd van de grootste afbeelding of het grootste tekstblok dat zichtbaar is in de viewport, ten opzichte van het moment waarop de pagina voor het eerst werd geladen.
+
+De LCP scoort 5,7s (rood). Dit moet dus echt worden verbeterd. Dit kan worden verbeterd door niet gebruikte Javascript te beperken. Het laden van scripts moeten ook worden uitgesteld totdat ze nodig zijn, zodat er minder bytes worden verbruikt door netwerkactiviteit. 
+
+Als er niet aan de serverzijde wordt gerenderd, kun je je [JavaScript-bundels splitsen](https://web.dev/code-splitting-suspense/?utm_source=lighthouse&utm_medium=lr) met React.lazy(). In andere gevallen kun je de code splitsen via een externe bibliotheek, zoals [loadable-components](https://www.smooth-code.com/open-source/loadable-components/docs/getting-started/).
+(Hier heb ik me nog niet in verdiept)
+
+Als het LCP-element dynamisch wordt toegevoegd aan de pagina, moet je de afbeelding vooraf laden om LCP te optimaliseren.
+
+***
+
