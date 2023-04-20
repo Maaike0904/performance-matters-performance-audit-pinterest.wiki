@@ -15,3 +15,7 @@ Bekijk _[hier](https://pagespeed.web.dev/analysis/https-www-pinterest-ca/hhy52z1
 
 ### Largest Contentful Paint (LCP)
 Largest Contentful Paint (LCP) meet de laadsnelheid. Het markeert het punt in de tijdlijn van het laden van de pagina wanneer de hoofdinhoud van de pagina waarschijnlijk is geladen. Een snel LCP helpt de gebruiker gerust te stellen dat de pagina nuttig is.
+
+De statistiek Largest Contentful Paint (LCP) rapporteert de weergavetijd van de grootste afbeelding of het grootste tekstblok dat zichtbaar is in de viewport, ten opzichte van het moment waarop de pagina voor het eerst werd geladen.
+
+
