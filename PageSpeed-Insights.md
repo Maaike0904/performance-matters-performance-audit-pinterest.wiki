@@ -39,18 +39,26 @@ Als er niet aan de serverzijde wordt gerenderd, kun je je [JavaScript-bundels sp
 
 Als het LCP-element dynamisch wordt toegevoegd aan de pagina, moet je de afbeelding vooraf laden om LCP te optimaliseren.
 
+***
+
 ### Cumulative Layout Shift (CLS)
 De Cumulative Layout Shift is een metric die Google gebruikt om in te zien hoe visueel stabiel de pagina's op jouw website zijn. Er wordt hierbij gekeken naar onverwacht verschuivende elementen die de layout van de pagina veranderen. De CLS scoort op de desktop 0,08. Dit valt binnen het groene vak, en is dus goed genoeg om het zo te laten. Op de mobiel scoort de CLS 0,11. Dit valt binnen de oranje categorie en is daarbij nog niet goed op orde. 
 * Animaties die niet samengesteld zijn, kunnen langzaam zijn en ertoe leiden dat de CLS toeneemt. Het is ook belangrijk om grote indelingsverschuivingen te vermijden. Deze DOM-elementen dragen het meeste bij aan de CLS van de pagina. Op deze pagina zijn er 2 elementen gevonden die daar voor zorgen.
+
+***
 
 ### First Contentful Paint (FCP)
 De First Contentful Paint (FCP) meet de tijd vanaf het moment dat de pagina begint te laden tot het moment waarop een deel van de inhoud van de pagina op het scherm wordt weergegeven. De FCP scoort op desktop 2,2s (oranje) en op de mobiel 3,5 (rood). Er moet hier dus duidelijk veel verbeteren. Dit kun je verbeteren door ervoor te zorgen dat tekst zichtbaar blijft tijdens het laden van weblettertypen. 
 * Met de css-functie `[font-display](https://developer.chrome.com/docs/lighthouse/performance/font-display/?utm_source=lighthouse&utm_medium=lr)` kun je ervoor zorgen dat tekst zichtbaar is voor gebruikers terwijl weblettertypen worden geladen. 
 * Je kunt het ook verbeteren door het doorlinken van kritieke [verzoeken te voorkomen](https://developer.chrome.com/docs/lighthouse/performance/critical-request-chains/?utm_source=lighthouse&utm_medium=lr). Overweeg de lengte van ketens te verkleinen, de downloadgrootte van bronnen te beperken of het downloaden van onnodige bronnen uit te stellen om de laadtijd van de pagina te verbeteren.
 
+***
+
 ### Speed Index (SI)
 Dit meet hoe lang het duurt voordat de gebruiker content te zien krijgt op de website. Speed Index is afhankelijk van de grootte van de viewport en wordt vaak uitgedrukt in milliseconden: hoe minder tijd, hoe beter de score. De speed index is op de desktop 3,4 s (rood). Op de mobiel is dat 12,2 s (rood). Dit is erg slecht! 
 * Met de css-functie `[font-display](https://developer.chrome.com/docs/lighthouse/performance/font-display/?utm_source=lighthouse&utm_medium=lr)` kun je ervoor zorgen dat tekst zichtbaar is voor gebruikers terwijl weblettertypen worden geladen. Dit kan zorgen voor een betere laadsnelheid voor het laden van de content.
+
+***
 
 ### Total Blocking Time (TBT)
 De Total Blocking Time is op de desktop 620 ms (rood), en op mobiel 2.540 ms (rood). Dit is erg hoog. 
