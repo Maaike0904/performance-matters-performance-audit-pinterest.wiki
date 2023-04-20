@@ -31,9 +31,9 @@ Bekijk _[hier](https://pagespeed.web.dev/analysis/https-www-pinterest-ca/hhy52z1
 
 ### Largest Contentful Paint (LCP)
 **Mobiel**
-<img width="324" alt="Scherm­afbeelding 2023-04-20 om 22 14 52" src="https://user-images.githubusercontent.com/112861144/233478082-e7d7eb30-340c-4da0-8ff8-44ef0b8e49f8.png">
+<br><img width="324" alt="Scherm­afbeelding 2023-04-20 om 22 14 52" src="https://user-images.githubusercontent.com/112861144/233478082-e7d7eb30-340c-4da0-8ff8-44ef0b8e49f8.png">
 **Desktop**
-<img width="324" alt="Scherm­afbeelding 2023-04-20 om 22 15 05" src="https://user-images.githubusercontent.com/112861144/233478104-19e20cfe-7f02-4d29-a693-a2aeeb30ce75.png">
+<br><img width="324" alt="Scherm­afbeelding 2023-04-20 om 22 15 05" src="https://user-images.githubusercontent.com/112861144/233478104-19e20cfe-7f02-4d29-a693-a2aeeb30ce75.png">
 
 Largest Contentful Paint (LCP) meet de laadsnelheid. Het markeert het punt in de tijdlijn van het laden van de pagina wanneer de hoofdinhoud van de pagina waarschijnlijk is geladen. Een snel LCP helpt de gebruiker gerust te stellen dat de pagina nuttig is.
 
@@ -50,9 +50,9 @@ Als het LCP-element dynamisch wordt toegevoegd aan de pagina, moet je de afbeeld
 
 ### Cumulative Layout Shift (CLS)
 **Mobiel**
-<img width="314" alt="Scherm­afbeelding 2023-04-20 om 22 16 22" src="https://user-images.githubusercontent.com/112861144/233478288-37353bd3-1c40-4ab0-b7c5-1ef3111e6309.png">
+<br><img width="314" alt="Scherm­afbeelding 2023-04-20 om 22 16 22" src="https://user-images.githubusercontent.com/112861144/233478288-37353bd3-1c40-4ab0-b7c5-1ef3111e6309.png">
 **Desktop**
-<img width="312" alt="Scherm­afbeelding 2023-04-20 om 22 16 31" src="https://user-images.githubusercontent.com/112861144/233478312-caa2c03d-512c-4292-814b-6fb0b790da2b.png">
+<br><img width="312" alt="Scherm­afbeelding 2023-04-20 om 22 16 31" src="https://user-images.githubusercontent.com/112861144/233478312-caa2c03d-512c-4292-814b-6fb0b790da2b.png">
 
 De Cumulative Layout Shift is een metric die Google gebruikt om in te zien hoe visueel stabiel de pagina's op jouw website zijn. Er wordt hierbij gekeken naar onverwacht verschuivende elementen die de layout van de pagina veranderen. De CLS scoort op de desktop 0,08. Dit valt binnen het groene vak, en is dus goed genoeg om het zo te laten. Op de mobiel scoort de CLS 0,11. Dit valt binnen de oranje categorie en is daarbij nog niet goed op orde. 
 * Animaties die niet samengesteld zijn, kunnen langzaam zijn en ertoe leiden dat de CLS toeneemt. Het is ook belangrijk om grote indelingsverschuivingen te vermijden. Deze DOM-elementen dragen het meeste bij aan de CLS van de pagina. Op deze pagina zijn er 2 elementen gevonden die daar voor zorgen.
@@ -61,21 +61,21 @@ De Cumulative Layout Shift is een metric die Google gebruikt om in te zien hoe v
 
 ### First Contentful Paint (FCP)
 **Mobiel**
-<img width="321" alt="Scherm­afbeelding 2023-04-20 om 22 17 27" src="https://user-images.githubusercontent.com/112861144/233478542-74d89601-9c36-4658-a7dd-1fb5d08797d6.png">
+<br><img width="321" alt="Scherm­afbeelding 2023-04-20 om 22 17 27" src="https://user-images.githubusercontent.com/112861144/233478542-74d89601-9c36-4658-a7dd-1fb5d08797d6.png">
 **Desktop**
-<img width="323" alt="Scherm­afbeelding 2023-04-20 om 22 17 34" src="https://user-images.githubusercontent.com/112861144/233478590-ad01bf5f-dfc3-473b-b890-3b22de39d964.png">
+<br><img width="323" alt="Scherm­afbeelding 2023-04-20 om 22 17 34" src="https://user-images.githubusercontent.com/112861144/233478590-ad01bf5f-dfc3-473b-b890-3b22de39d964.png">
 
 De First Contentful Paint (FCP) meet de tijd vanaf het moment dat de pagina begint te laden tot het moment waarop een deel van de inhoud van de pagina op het scherm wordt weergegeven. De FCP scoort op desktop 2,2s (oranje) en op de mobiel 3,5 (rood). Er moet hier dus duidelijk veel verbeteren. Dit kun je verbeteren door ervoor te zorgen dat tekst zichtbaar blijft tijdens het laden van weblettertypen. 
-* Met de css-functie `[font-display](https://developer.chrome.com/docs/lighthouse/performance/font-display/?utm_source=lighthouse&utm_medium=lr)` kun je ervoor zorgen dat tekst zichtbaar is voor gebruikers terwijl weblettertypen worden geladen. 
+* Met de css-functie [`font-display`](https://developer.chrome.com/docs/lighthouse/performance/font-display/?utm_source=lighthouse&utm_medium=lr) kun je ervoor zorgen dat tekst zichtbaar is voor gebruikers terwijl weblettertypen worden geladen. 
 * Je kunt het ook verbeteren door het doorlinken van kritieke [verzoeken te voorkomen](https://developer.chrome.com/docs/lighthouse/performance/critical-request-chains/?utm_source=lighthouse&utm_medium=lr). Overweeg de lengte van ketens te verkleinen, de downloadgrootte van bronnen te beperken of het downloaden van onnodige bronnen uit te stellen om de laadtijd van de pagina te verbeteren.
 
 ***
 
 ### Speed Index (SI)
 **Mobiel**
-<img width="136" alt="Scherm­afbeelding 2023-04-20 om 22 19 06" src="https://user-images.githubusercontent.com/112861144/233478793-1e507573-f1ec-4b02-8732-539f0eab3905.png">
+<br><img width="136" alt="Scherm­afbeelding 2023-04-20 om 22 19 06" src="https://user-images.githubusercontent.com/112861144/233478793-1e507573-f1ec-4b02-8732-539f0eab3905.png">
 **Desktop**
-<img width="133" alt="Scherm­afbeelding 2023-04-20 om 22 19 14" src="https://user-images.githubusercontent.com/112861144/233478806-38b73459-6722-41bf-8a0a-c2d7c328965f.png">
+<br><img width="133" alt="Scherm­afbeelding 2023-04-20 om 22 19 14" src="https://user-images.githubusercontent.com/112861144/233478806-38b73459-6722-41bf-8a0a-c2d7c328965f.png">
 
 Dit meet hoe lang het duurt voordat de gebruiker content te zien krijgt op de website. Speed Index is afhankelijk van de grootte van de viewport en wordt vaak uitgedrukt in milliseconden: hoe minder tijd, hoe beter de score. De speed index is op de desktop 3,4 s (rood). Op de mobiel is dat 12,2 s (rood). Dit is erg slecht! 
 * Met de css-functie `[font-display](https://developer.chrome.com/docs/lighthouse/performance/font-display/?utm_source=lighthouse&utm_medium=lr)` kun je ervoor zorgen dat tekst zichtbaar is voor gebruikers terwijl weblettertypen worden geladen. Dit kan zorgen voor een betere laadsnelheid voor het laden van de content.
@@ -84,9 +84,9 @@ Dit meet hoe lang het duurt voordat de gebruiker content te zien krijgt op de we
 
 ### Total Blocking Time (TBT)
 **Mobiel**
-<img width="181" alt="Scherm­afbeelding 2023-04-20 om 22 20 04" src="https://user-images.githubusercontent.com/112861144/233478981-346b5d8d-b328-4fb7-90ef-ef5326126caa.png">
+<br><img width="181" alt="Scherm­afbeelding 2023-04-20 om 22 20 04" src="https://user-images.githubusercontent.com/112861144/233478981-346b5d8d-b328-4fb7-90ef-ef5326126caa.png">
 **Desktop**
-<img width="182" alt="Scherm­afbeelding 2023-04-20 om 22 20 10" src="https://user-images.githubusercontent.com/112861144/233478999-3c163c52-e280-4f94-bcf4-dad957359ffe.png">
+<br><img width="182" alt="Scherm­afbeelding 2023-04-20 om 22 20 10" src="https://user-images.githubusercontent.com/112861144/233478999-3c163c52-e280-4f94-bcf4-dad957359ffe.png">
 
 De Total Blocking Time is op de desktop 620 ms (rood), en op mobiel 2.540 ms (rood). Dit is erg hoog. Deze score kan verbeterd worden door:
 * Javascript efficiënter te schrijven en onnodige Javascript weg te laten of te verwijderen.
