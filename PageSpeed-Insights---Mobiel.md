@@ -11,5 +11,10 @@ Bekijk _[hier](https://pagespeed.web.dev/analysis/https-www-pinterest-ca/hhy52z1
 ## Aanbevelingen
 <img width="955" alt="Scherm­afbeelding 2023-04-19 om 13 40 46" src="https://user-images.githubusercontent.com/112861144/233064144-28e6c19d-d190-4118-849c-4eeb9473c4a9.png">
 
+### Largest Contentful Paint (LCP)
+Largest Contentful Paint (LCP) meet de laadsnelheid. Het markeert het punt in de tijdlijn van het laden van de pagina wanneer de hoofdinhoud van de pagina waarschijnlijk is geladen. Een snel LCP helpt de gebruiker gerust te stellen dat de pagina nuttig is.
+
+
+
 ## Diagnostische gegevens
 <img width="956" alt="Scherm­afbeelding 2023-04-19 om 13 41 00" src="https://user-images.githubusercontent.com/112861144/233064147-c36df9f7-6794-4f6d-b314-8cd6984841db.png">
