@@ -61,6 +61,8 @@ Dit meet hoe lang het duurt voordat de gebruiker content te zien krijgt op de we
 ***
 
 ### Total Blocking Time (TBT)
-De Total Blocking Time is op de desktop 620 ms (rood), en op mobiel 2.540 ms (rood). Dit is erg hoog. 
-* Deze score kan verbeterd worden door Javascript efficiënter te schrijven en onnodige Javascript weg te laten of te verwijderen.
+De Total Blocking Time is op de desktop 620 ms (rood), en op mobiel 2.540 ms (rood). Dit is erg hoog. Deze score kan verbeterd worden door:
+* Javascript efficiënter te schrijven en onnodige Javascript weg te laten of te verwijderen.
+* De impact van code van derden beperken. [Code van derden](https://web.dev/optimizing-content-efficiency-loading-third-party-javascript/) kan van grote invloed zijn op de laadprestaties. Beperk het aantal overbodige externe providers en probeer code van derden te laden nadat je primaire pagina is geladen.
+* [Primaire threadbewerkingen](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown/?utm_source=lighthouse&utm_medium=lr) te minimaliseren. Overweeg de tijd te verminderen die aan het parseren, compileren en uitvoeren van JS wordt besteed. Het leveren van kleinere JS-payloads kan hierbij helpen. 
 
